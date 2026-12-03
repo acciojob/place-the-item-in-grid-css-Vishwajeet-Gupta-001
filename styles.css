@@ -1,2 +1,12 @@
+.holder{
+	width:200px;
+	background-color:aqua;
+	display:grid;
+	grid-template-columns:repeat(2,50%);
+	grid-template-rows:repeat(2,50%);
+}
 
-/* Your CSS Code here. */
+.item{
+	border:1px solid black;
+	color:white;
+}
